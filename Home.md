@@ -5,4 +5,4 @@
 
 ## Buff overlay
 
-![image](https://github.com/Nithanim/arcdps-wvw/assets/2402064/7bc28dba-a224-4305-add8-0aeb90926030)
+![image](https://github.com/Nithanim/arcdps-wvw/assets/2402064/3c01fed2-1d63-496b-8eae-35c23b58d014)
